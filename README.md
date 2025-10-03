@@ -65,8 +65,8 @@ Understand the role of VPNs in protecting privacy and securing communication by 
 
 ### 🔗 Connection Status
 
-| State         | Screenshot      | Description                                     |
-|---------------|----------------|-------------------------------------------------|
+| State         | Description                                     |
+|---------------|-------------------------------------------------|
 | **Before VPN**  | Not connected, real IP/location visible.        |
 | **After VPN**   | Connected to Japan server, new VPN IP assigned. |
 
@@ -74,8 +74,8 @@ Understand the role of VPNs in protecting privacy and securing communication by 
 
 ### 🚀 Network Speed Test
 
-| State         | Screenshot      | Download (Mbps) | Upload (Mbps) | Server Location |
-|---------------|----------------|-----------------|--------------|----------------|
+| State         | Download (Mbps) | Upload (Mbps) | Server Location |
+|---------------|-----------------|--------------|----------------|
 | **Before VPN**  | 139.2           | 95.2           | Chennai        |
 | **After VPN**   | 3.44            | 4.17           | Tokyo          |
 
